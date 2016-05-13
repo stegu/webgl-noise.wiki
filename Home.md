@@ -30,7 +30,7 @@ All the noise functions return values in the range -1 to 1, with a more or less 
 
 ## N-D return types
 
-All classic and simplex noise functions above return a single float. For the equivalents of `noise2()`, `noise3()`and `noise4()`, you need to call these noise functions several times with different constant offsets for the arguments, e.g. `vec3(snoise(P), snoise(P+17.0), snoise(P-43.0))`. People have different opinions on whether these offsets should be integers for the classic noise functions to match the spacing of the zeroes, so we have left that for you to decide for yourself. For most applications, the exact offsets don't really matter as long as they are not too small or too close to the noise lattice period (289 in our implementation).
+All classic and simplex noise functions above return a single float. For the equivalents of the GLSL native functions `noise2()`, `noise3()`and `noise4()` that are still unimplemented on every relevant platform, you need to call these noise functions several times with different constant offsets for the arguments, e.g. `vec3(snoise(P), snoise(P+17.0), snoise(P-43.0))`. People have different opinions on whether these offsets should be integers for the classic noise functions to match the spacing of the zeroes, so we have left that for you to decide for yourself. For most applications, the exact offsets don't really matter as long as they are not too small or too close to the noise lattice period (289 in our implementation).
 
 # Other noise implementations
 
