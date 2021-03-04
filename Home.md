@@ -8,9 +8,15 @@ The source code has been available online here on Github for some time, and you 
 
 **_NOTE: You don't need a super fast GPU to use these functions. They are useful even on low end hardware, old hardware and embedded OpenGL ES hardware with low performance._**
 
+## Live demo!
+
 A WebGL live demo of many of the functions provided are here: [[https://stegu.github.com/webgl-noise/webdemo/]].
 
+## Dead demo
+
 The repository also contains an old and, sadly, long outdated and abandoned C code for a cross-platform benchmark and a demo. To compile and run these programs, you need a desktop OS like Linux, Windows, MacOSX or some flavor of Unix with OpenGL support, and the GLFW library ([[http://glfw.sourceforge.net]]). Makefiles are provided for Linux, Windows and MacOS X. The demo is a few years old and might be tricky to compile because it uses GLFW 2.x and old school OpenGL 2.1 calls (because that's what MacOS X required back in 2011), and I would advise against resurrecting the demo and benchmarking code. The CPU code is old and stale. However, the GLSL noise functions as such have aged well, and they are perfectly useful even in OpenGL 4.x, not only in WebGL.
+
+## List of functions
 
 The GLSL source files and the noise functions that were originally published here were:
 
@@ -75,6 +81,7 @@ Another, earlier GLSL 1.20 compatible implementation of "flow noise" using the o
 
 # Demos and Applications of webgl-noise
 
+* Our own [local demo](https://stegu.github.com/webgl-noise/webdemo/)
 * **[Altered Qualia](http://alteredqualia.com/)**'s Noise Shader Demo Pages: [flesh](http://alteredqualia.com/three/examples/webgl_shader_flesh.html), [slime](http://alteredqualia.com/three/examples/webgl_shader_slime.html), [copper](http://alteredqualia.com/three/examples/webgl_shader_copper.html), [mercury](http://alteredqualia.com/three/examples/webgl_shader_mercury.html), [gold](http://alteredqualia.com/three/examples/webgl_shader_gold.html), [stucco](http://alteredqualia.com/three/examples/webgl_shader_stucco.html), [amber](http://alteredqualia.com/three/examples/webgl_shader_amber.html), [sparks](http://alteredqualia.com/three/examples/webgl_shader_sparks.html)
 * Miaumiau Labs' [Curl Noise + Volume Shadow particles demonstration](http://www.miaumiau.cat/2011/08/curl-noise-volume-shadow-particles/)
 
