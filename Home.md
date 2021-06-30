@@ -81,7 +81,7 @@ Another, earlier GLSL 1.20 compatible implementation of "flow noise" using the o
 
 # Demos and Applications of webgl-noise
 
-* Our own [local demo](https://stegu.github.com/webgl-noise/webdemo/)
+* Our own [local demo](https://stegu.github.io/webgl-noise/webdemo/)
 * **[Altered Qualia](http://alteredqualia.com/)**'s Noise Shader Demo Pages: [flesh](http://alteredqualia.com/three/examples/webgl_shader_flesh.html), [slime](http://alteredqualia.com/three/examples/webgl_shader_slime.html), [copper](http://alteredqualia.com/three/examples/webgl_shader_copper.html), [mercury](http://alteredqualia.com/three/examples/webgl_shader_mercury.html), [gold](http://alteredqualia.com/three/examples/webgl_shader_gold.html), [stucco](http://alteredqualia.com/three/examples/webgl_shader_stucco.html), [amber](http://alteredqualia.com/three/examples/webgl_shader_amber.html), [sparks](http://alteredqualia.com/three/examples/webgl_shader_sparks.html)
 * Miaumiau Labs' [Curl Noise + Volume Shadow particles demonstration](http://www.miaumiau.cat/2011/08/curl-noise-volume-shadow-particles/)
 
