@@ -10,7 +10,7 @@ The source code has been available online here on Github for some time, and you 
 
 ## Live demo!
 
-A WebGL live demo of many of the functions provided are here: [[https://stegu.github.com/webgl-noise/webdemo/]].
+A WebGL live demo of many of the functions provided are here: [[https://stegu.github.io/webgl-noise/webdemo/]].
 
 ## Dead demo
 
