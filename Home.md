@@ -1,6 +1,6 @@
 # Noise for GLSL 1.20
 
-Note that newer, faster and more versatile versions of 2-D and 3-D simplex noise were published in 2022. They can be found on [[https://github.org/stegu/psrndoise/]]. This repository is still relevant, though, because it has 4-D noise, classic Perlin noise and Worley noise, neither of which are in the new repository.
+Note that newer, faster and more versatile versions of 2-D and 3-D simplex noise were published in 2022. They can be found on [[https://github.org/stegu/psrdnoise/]]. This repository is still relevant, though, because it has 4-D noise, classic Perlin noise and Worley noise, neither of which are in the new repository.
 
 This repository contains GLSL source code for Perlin noise in 2D, 3D and 4D, both the modern simplex versions and the classic versions, including periodic noise similar to the `pnoise()` function in RenderMan SL. The functions have very good performance and no dependencies on external data. The code is open source, licensed under the terms of the OSI-approved and very permissive MIT license. For licensing details, please refer to the LICENSE file in the repository.
 
