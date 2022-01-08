@@ -2,11 +2,23 @@
 
 Note that newer, faster and more versatile versions of 2-D and 3-D simplex noise were published in 2022. They can be found on [[https://github.com/stegu/psrdnoise/]]. This repository is still relevant, though, because it has 4-D noise, classic Perlin noise and Worley noise, neither of which are in the new repository.
 
+Many other noise implementations make heavy use of a texture lookup table and are texture bandwidth limited. The noise functions in this library, however, are completely self contained with no dependency on external data. While not quite as fast as texture-based implementations on typical current desktop GPUs, they are more scalable to massive parallelism and much more convenient to use, and
+they can make good use of unused ALU resources when run concurrently with a typical texture-intensive rendering.
+
+2016-05-13: Ashima Arts is now defunct as a company, so I cloned this repository from ashima/webgl-noise to here.
+
 This repository contains GLSL source code for Perlin noise in 2D, 3D and 4D, both the modern simplex versions and the classic versions, including periodic noise similar to the `pnoise()` function in RenderMan SL. The functions have very good performance and no dependencies on external data. The code is open source, licensed under the terms of the OSI-approved and very permissive MIT license. For licensing details, please refer to the LICENSE file in the repository.
+
+* Simplex noise functions are (C) Ashima Arts and Stefan Gustavson
+* Classic noise functions are (C) Stefan Gustavson
+* Cellular ("Worley") noise functions are (C) Stefan Gustavson
+* The "psrdnoise" functions are (C) Stefan Gustavson
+
+The simplex noise functions follow Ken Perlin's original idea, more clearly explained in Stefan Gustavson's paper "Simplex noise demystified" http://www.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf but without using any uniform arrays or texture lookups.
 
 A scientific paper about this was accepted for publication in JGT, (Journal of Graphics Tools), and after a long delay it finally appeared in print in June 2012: [[http://dx.doi.org/10.1080/2151237X.2012.649621]]. You are also welcome to read our preprint on [[http://www.itn.liu.se/~stegu/jgt2012/]], which is not locked up behind a paywall.
 
-The source code has been available online here on Github for some time, and you can of course use the functions without reading any part of the article. They require no setup or external data, just the GLSL source provided here, and they should work on any current OpenGL platform, including OpenGL 2.1, OpenGL 3.x and 4.x, OpenGL ES 2.x and WebGL 1.0. They will also work in limited vertex shader environments where texture lookup is not available. In WebGL and OpenGL ES, you will need to use high precision (`precision highp float`) for any of the functions to work.
+You can of course use the functions without reading any part of the article. They require no setup or external data, just the GLSL source provided here, and they should work on any current OpenGL platform, including OpenGL 2.1, OpenGL 3.x and 4.x, OpenGL ES 2.x and WebGL 1.0. They will also work in limited vertex shader environments where texture lookup is not available. In WebGL and OpenGL ES, you will need to use high precision (`precision highp float`) for any of the functions to work.
 
 **_NOTE: You don't need a super fast GPU to use these functions. They are useful even on low end hardware, old hardware and embedded OpenGL ES hardware with low performance._**
 
@@ -50,7 +62,7 @@ The motivation for these functions not using any textures or arrays is ease of u
 
 A few GLSL 1.20 compatible implementations of cellular noise ("Worley noise") are available in this repository, and also on [[http://www.itn.liu.se/~stegu/GLSL-cellular/]]. It is a straightforward but non-trivial implementation of previous ideas from software procedural shading, using the ideas for pseudo-random permutation from the computational Perlin noise originally presented here, with some optional shortcuts for situations where speed is more important than accuracy.
 
-# Tiling simplex noise with analytic derivatives and rotating gradients
+# Tiling 2-D simplex noise with analytic derivatives and rotating gradients
 
 In May 2016, another newly written variation on 2-D simplex noise was uploaded here, with eight separate but similar functions:
 
